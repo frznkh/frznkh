@@ -35,16 +35,12 @@ My interests span software engineering, backend development, artificial intellig
 ### GitHub Analytics
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=frznkh&show_icons=true&hide_border=true&theme=transparent" height="165" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=frznkh&layout=compact&hide_border=true&theme=transparent" height="165" />
+  <img src="https://github-readme-stats.vercel.app/api?username=frznkh&show_icons=true&hide_border=true&theme=radical&include_all_commits=true&count_private=true" height="190" alt="GitHub Stats" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=frznkh&layout=compact&hide_border=true&theme=radical" height="190" alt="Top Languages" />
 </p>
 
 <p align="center">
-  <img src="https://streak-stats.demolab.com?user=frznkh&hide_border=true&theme=transparent" width="70%" />
-</p>
-
-<p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=frznkh&theme=github-compact&hide_border=true" width="100%" />
+  <img src="https://streak-stats.demolab.com?user=frznkh&hide_border=true&theme=radical" width="75%" alt="GitHub Streak" />
 </p>
 
 ---
