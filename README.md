@@ -37,6 +37,9 @@ My interests span software engineering, backend development, artificial intellig
 <p align="center">
   <img src="https://streak-stats.demolab.com?user=frznkh&hide_border=true&theme=radical" width="75%" alt="GitHub Streak" />
 </p>
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=frznkh&layout=compact&hide_border=true&theme=radical" height="190" alt="Top Languages" />
+</p>
 
 ---
 
