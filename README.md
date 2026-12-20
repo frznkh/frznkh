@@ -31,7 +31,6 @@ My interests span software engineering, backend development, artificial intellig
 > Building software is not just about writing code. It is about designing systems that are reliable, scalable, maintainable, and meaningful.
 
 ---
-
 ### GitHub Analytics
 
 \<p align="center">   \<img src="[https://github-readme-stats.vercel.app/api?username=frznkh&show_icons=true&hide_border=true&theme=transparent](https://github-readme-stats.vercel.app/api?username=frznkh\&show_icons=true\&hide_border=true\&theme=transparent)" height="165" />   \<img src="[https://github-readme-stats.vercel.app/api/top-langs/?username=frznkh&layout=compact&hide_border=true&theme=transparent](https://github-readme-stats.vercel.app/api/top-langs/?username=frznkh\&layout=compact\&hide_border=true\&theme=transparent)" height="165" /> \</p>
@@ -43,6 +42,11 @@ My interests span software engineering, backend development, artificial intellig
 \</p>
 
 ---
+
+### Connect
+
+[GitHub](https://github.com/frznkh)
+
 
 ### Connect
 
