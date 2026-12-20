@@ -31,24 +31,24 @@ My interests span software engineering, backend development, artificial intellig
 > Building software is not just about writing code. It is about designing systems that are reliable, scalable, maintainable, and meaningful.
 
 ---
+
 ### GitHub Analytics
 
-\<p align="center">   \<img src="[https://github-readme-stats.vercel.app/api?username=frznkh&show_icons=true&hide_border=true&theme=transparent](https://github-readme-stats.vercel.app/api?username=frznkh\&show_icons=true\&hide_border=true\&theme=transparent)" height="165" />   \<img src="[https://github-readme-stats.vercel.app/api/top-langs/?username=frznkh&layout=compact&hide_border=true&theme=transparent](https://github-readme-stats.vercel.app/api/top-langs/?username=frznkh\&layout=compact\&hide_border=true\&theme=transparent)" height="165" /> \</p>
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=frznkh&show_icons=true&hide_border=true&theme=transparent" height="165" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=frznkh&layout=compact&hide_border=true&theme=transparent" height="165" />
+</p>
 
-\<p align="center">   \<img src="[https://streak-stats.demolab.com?user=frznkh&hide_border=true&theme=transparent](https://streak-stats.demolab.com?user=frznkh\&hide_border=true\&theme=transparent)" width="70%" /> \</p>
+<p align="center">
+  <img src="https://streak-stats.demolab.com?user=frznkh&hide_border=true&theme=transparent" width="70%" />
+</p>
 
-\<p align="center">
-&#x20; \<img src="[https://github-readme-activity-graph.vercel.app/graph?username=frznkh&theme=github-compact&hide_border=true](https://github-readme-activity-graph.vercel.app/graph?username=frznkh\&theme=github-compact\&hide_border=true)" width="100%" />
-\</p>
+<p align="center">
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=frznkh&theme=github-compact&hide_border=true" width="100%" />
+</p>
 
 ---
 
 ### Connect
 
-[GitHub](https://github.com/frznkh)
-
-
-### Connect
-
-[GitHub](https://github.com/frznkh)
-
+- [GitHub](https://github.com/frznkh)
